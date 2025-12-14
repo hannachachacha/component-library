@@ -40,14 +40,14 @@ It includes three reusable UI components — **Input**, **Toast**, and **Sidebar
 
 ### 1️⃣ **Input**
 A flexible text field with support for multiple types and optional clear button.
-**Props:**
+- **Props:**
   - `type`: `"text" | "password" | "number"`
   - `placeholder`: string
   - `clearable`: boolean (shows ✖ button to clear input)
-**Features:**
+- **Features:**
   - Password toggle visibility
   - Clearable input option
-**Stories:**
+- **Stories:**
   - Text input (with clearable)
   - Password input (with toggle, without clearable)
   - Number input (with clearable)
